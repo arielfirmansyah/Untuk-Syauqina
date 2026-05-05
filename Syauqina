@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Syauqina 💖</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #fff;
+}
+
+/* Box utama */
+.box {
+    margin: 50px;
+    padding: 30px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 20px;
+}
+
+/* Gambar */
+img {
+    width: 250px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4b5c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #ff1e3c;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+.popup-content {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.popup img {
+    width: 300px;
+}
+
+/* Animasi hati */
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 20px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Lagu background -->
+<audio autoplay loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<div class="box">
+
+<h1>Untuk Syauqina 💕</h1>
+
+<!-- Gambar korang -->
+<img src="gambar-korang.jpg">
+
+<p>
+Sayangku Syauqina,<br><br>
+
+Kalau hari ini terasa berat, ingatlah… awak tak keseorangan.  
+Saya sentiasa ada, walaupun tak sentiasa di depan mata.  
+Setiap ujian yang datang bukan untuk menjatuhkan awak,  
+tapi untuk kuatkan awak jadi lebih hebat dari semalam.  
+<br><br>
+
+Awak kuat… lebih kuat dari apa yang awak rasa.  
+Dan saya bangga sangat ada awak dalam hidup saya.  
+<br><br>
+
+Saya selalu bayangkan satu hari nanti…  
+awak menjadi seorang cikgu yang hebat.  
+<br><br>
+
+Dan di sisi awak, ada saya…  
+suami tercinta awak, Ariel,  
+yang akan terus berusaha menjadi seorang Engineer.  
+<br><br>
+
+Kenangan terakhir kita dating pada <b>11.04.2026</b>  
+akan sentiasa saya simpan dalam hati. 💞  
+<br><br>
+
+Saya akan sentiasa ada untuk awak, selamanya. 💖
+</p>
+
+<!-- Button surprise -->
+<button onclick="showPopup()">Klik sini 💌</button>
+
+</div>
+
+<!-- Popup Poster -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <img src="poster.jpg">
+        <br>
+        <button onclick="closePopup()">Tutup</button>
+    </div>
+</div>
+
+<script>
+function showPopup() {
+    document.getElementById("popup").style.display = "block";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+
+/* Hati jatuh */
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
